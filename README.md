@@ -131,6 +131,13 @@ Access QuickNode's blockchain infrastructure — RPC endpoints, indexing, and st
 **[npm](https://www.npmjs.com/package/@quicknode/mcp)**
 **[X](https://x.com/quicknode)**
 
+### ZETAPHY Neuro MCP
+
+Ask "is this token safe?": Neuro's reports on what a token contract allows, and on-chain threat flags, for Ethereum, BNB Chain, Base and Arbitrum. Read-only, no key.
+
+**[GitHub](https://github.com/pospos191-alt/zetaphy/tree/main/zetaphy-mcp)**
+**[npm](https://www.npmjs.com/package/@zetaphy/mcp)**
+
 ## Developer Tools
 
 Skills and tools to enhance your agent's Ethereum knowledge.
